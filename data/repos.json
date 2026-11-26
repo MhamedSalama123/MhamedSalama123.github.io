@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-25T18:05:51.163Z",
+  "generated": "2026-11-26T17:35:27.537Z",
   "user": "MhamedSalama123",
   "repos": [
     {
@@ -207,8 +207,14 @@
         "stars": 0,
         "updated": "2026-07-05T18:58:14Z"
       },
-      "video": {},
-      "poster": {}
+      "video": {
+        "en": "videos/teamflow-en.mp4",
+        "de": "videos/teamflow-de.mp4"
+      },
+      "poster": {
+        "en": "videos/teamflow-en.jpg",
+        "de": "videos/teamflow-de.jpg"
+      }
     },
     {
       "name": "KarriereScout",
