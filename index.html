@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mohamed Salama · Full Stack Developer</title>
+<meta name="description" content="Mohamed Salama: full stack developer and Software Engineering student at the University of Duisburg-Essen. Java, Spring Boot, Python, Angular, SQL.">
+<meta name="theme-color" content="#2448d8">
+
+<!-- Link previews (LinkedIn, WhatsApp, Slack, email) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mohamed Salama · Full Stack Developer">
+<meta property="og:description" content="Software Engineering student (B.Sc., Uni Duisburg-Essen). Projects, skills and contact.">
+<meta property="og:url" content="https://mhamedsalama123.github.io/">
+<meta property="og:image" content="https://mhamedsalama123.github.io/assets/photo.jpg">
+<meta name="twitter:card" content="summary">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%232448d8'/><text x='50%' y='54%' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='30' fill='white'>MS</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>/* turn on animations early so the hero entrance doesn't flash */
+  if (!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) && "IntersectionObserver" in window)
+    document.documentElement.classList.add("js-motion");</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="assets/avatar.jpg" alt="" width="36" height="36">Mohamed Salama</a>
+    <ul>
+      <li><a href="#projects" data-de="Projekte">Projects</a></li>
+      <li><a href="#skills" data-de="Kenntnisse">Skills</a></li>
+      <li><a href="#experience" data-de="Werdegang">Experience</a></li>
+      <li><a href="#contact" data-de="Kontakt">Contact</a></li>
+    </ul>
+    <div class="nav-tools">
+      <button class="pill" id="langBtn" type="button" aria-label="Sprache wechseln / Switch language">DE</button>
+      <button class="pill" id="themeBtn" type="button" aria-label="Toggle colour theme">◐</button>
+    </div>
+  </div>
+  <div class="scroll-bar" id="scrollBar" aria-hidden="true"></div>
+</header>
+<button class="to-top" id="toTop" type="button" aria-label="Back to top">↑</button>
+
+<main class="wrap" id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-bg" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div>
+      <div class="status"><i></i><span data-de="Offen für Werkstudenten- &amp; Einstiegspositionen · 16–20 Std./Woche">Open to Werkstudent &amp; entry-level roles · 16–20 h/week</span></div>
+      <h1 data-de="Full-Stack-Entwickler.<br><span>Student der Softwaretechnik.</span>">Full stack developer.<br><span>Software Engineering student.</span></h1>
+      <p class="lede" data-de="Ich entwickle Webanwendungen von Anfang bis Ende: Backends mit Spring Boot und Python, REST-APIs, Frontends mit Angular und JavaScript, mit PostgreSQL oder SQLite als Datenbank. Ich studiere Software Engineering an der Universität Duisburg-Essen.">I build web applications end to end: Spring Boot and Python backends, REST APIs, Angular and JavaScript frontends, with PostgreSQL or SQLite underneath. Currently studying Software Engineering at the University of Duisburg-Essen.</p>
+      <p class="caps-title" data-de="Außerdem unterstütze ich bei:">I can also help with:</p>
+      <ul class="caps">
+        <li data-de="<b>Datenanalyse &amp; Reports</b>: Daten mit Python, SQL und Excel sammeln, bereinigen und auswerten und als klare Berichte aufbereiten">
+          <b>Data analysis &amp; reports</b>: collecting, cleaning and analysing data with Python, SQL and Excel, and turning it into clear reports</li>
+        <li data-de="<b>Chatbots &amp; KI-Funktionen</b>: KI-Assistenten und LLM-basiertes Auslesen von E-Mails und Dokumenten (TeamFlow, SEP)">
+          <b>Chatbots &amp; AI features</b>: AI assistants and LLM-based parsing of emails and documents (TeamFlow, SEP)</li>
+        <li data-de="<b>Automatisierung</b>: Web-Scraping, geplante Abläufe und Push-Benachrichtigungen (KarriereScout)">
+          <b>Automation</b>: web scraping, scheduled jobs and push notifications (KarriereScout)</li>
+        <li data-de="<b>KI-Qualität &amp; Testing</b>: KI-Ausgaben nach klaren Kriterien bewerten, automatisierte Tests mit JUnit und Jasmine">
+          <b>AI quality &amp; testing</b>: evaluating AI output against clear criteria, automated tests with JUnit and Jasmine</li>
+      </ul>
+      <div class="cta">
+        <a class="btn primary" href="#projects" data-de="Projekte ansehen">See projects</a>
+        <a class="btn" id="cvBtn" href="assets/CV_Mohamed_Salama_EN.pdf" data-href-de="assets/Lebenslauf_Mohamed_Salama_DE.pdf" download hidden data-de="Lebenslauf (PDF) ↓">Download CV (PDF) ↓</a>
+        <a class="btn" href="https://github.com/MhamedSalama123" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="btn" href="https://www.linkedin.com/in/mohamed-salama-a4b074351/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </div>
+    <img class="avatar" src="assets/photo.jpg" alt="Mohamed Salama" width="600" height="750">
+  </div>
+
+  <!-- QUICK FACTS -->
+  <div class="stats" aria-label="Quick facts">
+    <div><b id="statRepos">–</b><span data-de="Öffentliche Repositories">Public repositories</span></div>
+    <div><b id="statLangs">–</b><span data-de="Sprachen auf GitHub">Languages on GitHub</span></div>
+    <div><b>C1</b><span data-de="Deutsch &amp; Englisch">German &amp; English</span></div>
+  </div>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="sec-head">
+      <h2 data-de="Projekte">Projects</h2>
+      <span class="label" data-de="Automatisch von GitHub geladen">Synced live from GitHub</span>
+    </div>
+    <div class="projects" id="featured"></div>
+
+    <div id="moreWrap" hidden>
+      <h3 class="sub" data-de="Weitere Repositories">More repositories</h3>
+      <div class="repo-grid" id="more"></div>
+    </div>
+    <p class="muted small" id="ghError" hidden data-de="GitHub ist gerade nicht erreichbar, daher werden die gespeicherten Projekte angezeigt.">GitHub could not be reached right now, so saved projects are shown.</p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="sec-head"><h2 data-de="Kenntnisse">Skills</h2><span class="label" data-de="Womit ich arbeite">What I work with</span></div>
+    <!-- filled by skills.js (edit the lists there) -->
+    <div class="skill-cats" id="skillCats"></div>
+    <div class="roles-head">
+      <h3 class="sub" data-de="Rollen, die ich ausfüllen kann">Roles I can fill</h3>
+      <p class="muted small" data-de="Mit der Maus auf eine Rolle fahren (oder antippen), um ihr Netz aus Fähigkeiten zu sehen.">Move the mouse onto a role (or tap it) to see its network of skills.</p>
+    </div>
+    <div class="roles" id="roles"></div>
+  </section>
+
+  <!-- EXPERIENCE + EDUCATION -->
+  <section id="experience">
+    <div class="sec-head"><h2 data-de="Werdegang">Experience &amp; education</h2></div>
+    <ol class="timeline">
+      <li>
+        <span class="when">10/2024 – 09/2026</span>
+        <div>
+          <h3>Safety Analyst &amp; Process Optimizer <span class="at">· Telus Digital</span></h3>
+          <ul class="feat">
+            <li data-de="Systematische Bewertung und Qualitätssicherung KI-gestützter Ausgaben und digitaler Workflows anhand klarer Evaluationskriterien.">Systematic evaluation and quality assurance of AI-generated output and digital workflows against clear criteria.</li>
+            <li data-de="Schnelles Verproben neuer Ansätze, strukturierte Fehleranalyse und Dokumentation von Best Practices für internationale Teams.">Rapid testing of new approaches, structured error analysis and best-practice documentation for international teams.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <span class="when" data-de="10/2023 – heute">10/2023 – present</span>
+        <div>
+          <h3>B.Sc. Software Engineering <span class="at" data-de="· Universität Duisburg-Essen">· University of Duisburg-Essen</span></h3>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ABOUT + CONTACT -->
+  <section id="contact">
+    <div class="about">
+      <div>
+        <div class="sec-head"><h2 data-de="Über mich">About</h2></div>
+        <div class="about-card">
+        <p data-de="Ich studiere Software Engineering an der Universität Duisburg-Essen und baue gern Tools, die Menschen wirklich nutzen. KarriereScout entstand, weil ich schneller passende Werkstudentenstellen finden wollte; beim SEP habe ich gelernt, im Team eine Full-Stack-Anwendung zu liefern, und mit TeamFlow, wie man KI in ein echtes Produkt bringt.">I'm a Software Engineering student at the University of Duisburg-Essen who likes building tools people actually use. KarriereScout started because I wanted a faster way to find Werkstudent roles; SEP taught me how to ship a full stack app in a team, and TeamFlow showed me how to bring AI into a real product.</p>
+        <p data-de="&lt;b&gt;Ich lerne schnell:&lt;/b&gt; Neue Frameworks, Tools und Codebasen schrecken mich nicht ab – ich arbeite mich zügig ein und tüftle gern an Lösungen. Ich packe dort mit an, wo das Team mich braucht, ob Frontend, Backend, Daten oder KI. Bei der Arbeitsweise bin ich &lt;b&gt;flexibel&lt;/b&gt; (remote, hybrid oder vor Ort), und für die passende Stelle &lt;b&gt;ziehe ich gern überall in Deutschland hin&lt;/b&gt;. Ich suche eine Werkstudenten- oder Einstiegsstelle, in der ich echte Verantwortung übernehmen und als Entwickler wachsen kann."><b>I learn fast:</b> new frameworks, tools and codebases don't scare me – I get up to speed quickly and enjoy figuring things out. I'm happy to work wherever the team needs me, whether that's frontend, backend, data or AI. I'm <b>flexible</b> in how I work (remote, hybrid or on-site), and for the right role I'm <b>happy to relocate anywhere in Germany</b>. I'm looking for a working-student or entry-level position where I can take on real responsibility and grow as a developer.</p>
+        <dl class="facts">
+          <div class="fact-link"><span class="fi" aria-hidden="true"><svg viewBox="0 0 24 24"><rect pathLength="1" x="3" y="5" width="18" height="14" rx="2"/><path pathLength="1" d="m3 7 9 6 9-6"/></svg></span>
+            <dt data-de="E-Mail">Email</dt><dd><a id="email" href="mailto:ms0491215@gmail.com">ms0491215@gmail.com</a><button class="copy" type="button" data-copy="email" data-de="Kopieren">Copy</button></dd></div>
+          <div class="fact-link"><span class="fi" aria-hidden="true"><svg viewBox="0 0 24 24"><path pathLength="1" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+            <dt data-de="Telefon">Phone</dt><dd><a id="phone" href="tel:+4917697705985">+49 176 97705985</a><button class="copy" type="button" data-copy="phone" data-de="Kopieren">Copy</button></dd></div>
+          <div><span class="fi" aria-hidden="true"><svg viewBox="0 0 24 24"><path pathLength="1" d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle pathLength="1" cx="12" cy="10" r="3"/></svg></span>
+            <dt data-de="Standort">Location</dt><dd data-de="Essen, Deutschland">Essen, Germany</dd></div>
+          <div><span class="fi" aria-hidden="true"><svg viewBox="0 0 24 24"><circle pathLength="1" cx="12" cy="12" r="10"/><path pathLength="1" d="M2 12h20"/><path pathLength="1" d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span>
+            <dt data-de="Sprachen">Languages</dt><dd data-de="Deutsch (C1) · Englisch (C1) · Arabisch (Muttersprache)">German (C1) · English (C1) · Arabic (native)</dd></div>
+          <div><span class="fi" aria-hidden="true"><svg viewBox="0 0 24 24"><rect pathLength="1" x="3" y="4" width="18" height="12" rx="2"/><path pathLength="1" d="M2 20h20"/><path pathLength="1" d="M9 8l-2 2 2 2M15 8l2 2-2 2"/></svg></span>
+            <dt data-de="Arbeitsweise">Work mode</dt><dd data-de="Remote, hybrid oder vor Ort">Remote, hybrid or on-site</dd></div>
+          <div><span class="fi" aria-hidden="true"><svg viewBox="0 0 24 24"><path pathLength="1" d="M1 4h14v12H1z"/><path pathLength="1" d="M15 8h4l3 3v5h-7"/><circle pathLength="1" cx="5.5" cy="18.5" r="2.2"/><circle pathLength="1" cx="18.5" cy="18.5" r="2.2"/></svg></span>
+            <dt data-de="Umzug">Relocation</dt><dd data-de="Bereit, überall in Deutschland hinzuziehen">Open to moving anywhere in Germany</dd></div>
+        </dl>
+        </div>
+      </div>
+
+      <div class="send">
+        <div class="sec-head"><h2 data-de="Nachricht senden">Send a message</h2></div>
+        <form id="contactForm" class="form" novalidate>
+          <div class="mail">
+            <div class="mail-bar"><span class="mail-dots"><i></i><i></i><i></i></span><span data-de="Neue Nachricht">New message</span></div>
+            <div class="mail-row"><span class="mail-k" data-de="An">To</span>
+              <span class="mail-to"><img src="assets/avatar.jpg" alt="" width="24" height="24">Mohamed Salama</span></div>
+            <div class="mail-row"><label class="mail-k" for="f-name" data-de="Von">From</label>
+              <div class="mail-pair">
+                <input id="f-name" name="name" required autocomplete="name" placeholder="Your name" data-ph-de="Ihr Name">
+                <input name="company" autocomplete="organization" placeholder="Company (optional)" data-ph-de="Unternehmen (optional)" aria-label="Company">
+              </div></div>
+            <div class="mail-row"><label class="mail-k" for="f-email" data-de="E-Mail">Email</label>
+              <input id="f-email" name="email" type="email" required autocomplete="email" placeholder="you@company.com" data-ph-de="sie@unternehmen.de"></div>
+            <div class="mail-row"><label class="mail-k" for="f-subject" data-de="Betreff">Subject</label>
+              <input id="f-subject" name="subject" required placeholder="e.g. Working student position" data-ph-de="z. B. Werkstudentenstelle"></div>
+            <textarea class="mail-body" name="message" rows="8" required aria-label="Message"
+              placeholder="Hi Mohamed, …" data-ph-de="Hallo Mohamed, …"></textarea>
+            <div class="mail-foot">
+              <button class="btn primary" type="submit"><span data-de="Senden">Send</span> <span aria-hidden="true">➤</span></button>
+              <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+            </div>
+            <!-- after sending: the window folds into a paper plane that flies off, then this success screen appears -->
+            <svg class="plane-trail" aria-hidden="true" viewBox="0 0 400 300" preserveAspectRatio="none"><path pathLength="1" d="M200 160 C 240 190, 300 150, 320 90 S 380 10, 420 -20"/></svg>
+            <svg class="plane" aria-hidden="true" viewBox="0 0 24 24"><path d="M22 2 15 22l-4-9-9-4z"/><path d="M22 2 11 13"/></svg>
+            <div class="mail-sent" id="mailSent" hidden>
+              <div class="sent-badge" aria-hidden="true">
+                <svg class="sent-check" viewBox="0 0 52 52"><circle pathLength="1" cx="26" cy="26" r="23"/><path pathLength="1" d="M15 27l7 7 15-16"/></svg>
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+              <h3 data-de="Nachricht gesendet!">Message sent!</h3>
+              <p data-de="Danke für Ihre Nachricht – ich melde mich so schnell wie möglich bei Ihnen.">Thanks for your message – I'll get back to you as soon as possible.</p>
+              <button type="button" class="btn" id="sendAnother" data-de="Weitere Nachricht schreiben">Write another message</button>
+            </div>
+          </div>
+          <!-- spam trap: real people never see or fill this -->
+          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="muted small" data-de="Ihre Angaben werden nur verwendet, um Ihre Nachricht an mich per E-Mail zuzustellen (Dienst: Web3Forms) und nicht weitergegeben.">Your details are only used to deliver your message to my inbox (via Web3Forms) and are never shared.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© <span id="year">2026</span> Mohamed Salama</span>
+    <span data-de="Projekte werden automatisch von GitHub geladen">Projects load automatically from GitHub</span>
+  </footer>
+</main>
+
+<dialog id="trailerDlg" aria-label="Project trailer">
+  <button class="pill dlg-close" id="trailerClose" type="button" aria-label="Close">✕</button>
+  <div id="trailerBox"></div>
+</dialog>
+
+<script src="projects.js"></script>
+<script src="lib/trailer-data.js"></script>
+<script src="lib/trailer.js"></script>
+<script src="skills.js"></script>
+<script src="app.js"></script>
+<script src="motion.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

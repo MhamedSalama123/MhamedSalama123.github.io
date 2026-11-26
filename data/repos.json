@@ -1,0 +1,313 @@
+{
+  "generated": "2026-11-25T18:05:51.163Z",
+  "user": "MhamedSalama123",
+  "repos": [
+    {
+      "name": "Reise--und-Kalenderverwaltungsplattform",
+      "url": "https://github.com/MhamedSalama123/Reise--und-Kalenderverwaltungsplattform",
+      "homepage": "",
+      "desc": "SEP is a web platform for friend groups planning shared trips. Users keep a personal calendar, group events into trips, and track costs and budgets. AI parses bookings from email (upload, IMAP, or Gmail) onto a shared calendar, and friends get invited to trips or events with per-friend privacy control. A German university coursework demo.",
+      "lang": "HTML",
+      "topics": [],
+      "stars": 0,
+      "pushed": "2026-07-27T20:23:56Z",
+      "created": "2026-07-27T20:20:43Z",
+      "trailer": {
+        "name": "Reise--und-Kalenderverwaltungsplattform",
+        "title": {
+          "en": "SEP: Trip & Calendar Platform",
+          "de": "SEP: Reise- & Kalenderplattform"
+        },
+        "tagline": {
+          "en": "A web platform for friend groups planning shared trips",
+          "de": "Eine Webplattform für Freundesgruppen, die gemeinsame Reisen planen"
+        },
+        "summary": {
+          "en": "A web platform for friend groups planning shared trips. Users keep a personal calendar, group events into trips, and track costs against a budget. Bookings are parsed from email by AI and placed on a shared calendar.",
+          "de": "Eine Webplattform für Freundesgruppen, die gemeinsame Reisen planen. Nutzer führen einen persönlichen Kalender, fassen Termine zu Reisen zusammen und behalten Kosten und Budget im Blick. Buchungen werden per KI aus E-Mails ausgelesen und im gemeinsamen…"
+        },
+        "features": {
+          "en": [
+            {
+              "title": "AI booking parser",
+              "detail": "email upload, IMAP or Gmail to calendar events"
+            },
+            {
+              "title": "Trips that group events, with shared expenses and budgets",
+              "detail": ""
+            },
+            {
+              "title": "Invite friends to trips or single events, with per-friend…",
+              "detail": ""
+            },
+            {
+              "title": "Layered Spring backend",
+              "detail": "controllers, services, DTOs, JPA entities, repositories"
+            }
+          ],
+          "de": [
+            {
+              "title": "KI-Buchungsparser",
+              "detail": "E-Mail-Upload, IMAP oder Gmail direkt in Kalendertermine"
+            },
+            {
+              "title": "Reisen, die Termine bündeln, mit geteilten Ausgaben und…",
+              "detail": ""
+            },
+            {
+              "title": "Freunde zu Reisen oder einzelnen Terminen einladen, mit…",
+              "detail": ""
+            },
+            {
+              "title": "Geschichtetes Spring-Backend",
+              "detail": "Controller, Services, DTOs, JPA-Entitäten, Repositories"
+            }
+          ]
+        },
+        "stack": [
+          "Java",
+          "Angular",
+          "PostgreSQL",
+          "Spring Boot",
+          "TypeScript",
+          "Docker Compose"
+        ],
+        "languages": [
+          {
+            "name": "HTML",
+            "pct": 85.6
+          },
+          {
+            "name": "Java",
+            "pct": 8.3
+          },
+          {
+            "name": "TypeScript",
+            "pct": 4.8
+          },
+          {
+            "name": "CSS",
+            "pct": 1.1
+          },
+          {
+            "name": "Dockerfile",
+            "pct": 0.2
+          }
+        ],
+        "topics": [],
+        "url": "https://github.com/MhamedSalama123/Reise--und-Kalenderverwaltungsplattform",
+        "homepage": "",
+        "stars": 0,
+        "updated": "2026-07-27T20:23:56Z"
+      },
+      "video": {
+        "en": "videos/Reise--und-Kalenderverwaltungsplattform-en.mp4",
+        "de": "videos/Reise--und-Kalenderverwaltungsplattform-de.mp4"
+      },
+      "poster": {
+        "en": "videos/Reise--und-Kalenderverwaltungsplattform-en.jpg",
+        "de": "videos/Reise--und-Kalenderverwaltungsplattform-de.jpg"
+      }
+    },
+    {
+      "name": "teamflow",
+      "url": "https://github.com/MhamedSalama123/teamflow",
+      "homepage": null,
+      "desc": "Full-stack team collaboration platform with real-time chat, Kanban boards, and an AI assistant — built with Spring Boot, Angular, and PostgreSQL.",
+      "lang": "Java",
+      "topics": [],
+      "stars": 0,
+      "pushed": "2026-07-05T18:58:14Z",
+      "created": "2026-06-23T19:24:06Z",
+      "trailer": {
+        "name": "teamflow",
+        "title": {
+          "en": "TeamFlow",
+          "de": "TeamFlow"
+        },
+        "tagline": {
+          "en": "Team collaboration with Kanban, real-time chat and an AI assistant",
+          "de": "Teamarbeit mit Kanban, Echtzeit-Chat und KI-Assistent"
+        },
+        "summary": {
+          "en": "A full-stack team collaboration app. Teams work in workspaces with role-based membership, plan projects on a drag-and-drop Kanban board, chat in real time with file attachments and get in-app notifications. A built-in AI assistant (Claude) summarizes…",
+          "de": "Eine Full-Stack-App für Teamarbeit. Teams arbeiten in Workspaces mit rollenbasierter Mitgliedschaft, planen Projekte auf einem Kanban-Board per Drag-and-drop, chatten in Echtzeit mit Dateianhängen und erhalten In-App-Benachrichtigungen. Ein integrierter…"
+        },
+        "features": {
+          "en": [
+            {
+              "title": "AI assistant (Claude)",
+              "detail": "summarizes projects, generates tasks and answers questions"
+            },
+            {
+              "title": "Real-time collaboration",
+              "detail": "Kanban board and project chat over WebSocket/STOMP, with file attachments"
+            },
+            {
+              "title": "Workspaces & roles",
+              "detail": "owner, admin and member roles, invitations and per-project file management"
+            },
+            {
+              "title": "Secure sign-in",
+              "detail": "JWT, Google OAuth, email verification and password reset"
+            }
+          ],
+          "de": [
+            {
+              "title": "KI-Assistent (Claude)",
+              "detail": "fasst Projekte zusammen, erstellt Aufgaben und beantwortet Fragen"
+            },
+            {
+              "title": "Echtzeit-Zusammenarbeit",
+              "detail": "Kanban-Board und Projekt-Chat über WebSocket/STOMP, mit Dateianhängen"
+            },
+            {
+              "title": "Workspaces & Rollen",
+              "detail": "Owner, Admin und Member, Einladungen und Dateiverwaltung pro Projekt"
+            },
+            {
+              "title": "Sichere Anmeldung",
+              "detail": "JWT, Google OAuth, E-Mail-Verifizierung und Passwort-Reset"
+            }
+          ]
+        },
+        "stack": [
+          "Spring Boot 4",
+          "Angular 21",
+          "PostgreSQL",
+          "Java 21",
+          "TypeScript",
+          "Claude API"
+        ],
+        "languages": [
+          {
+            "name": "Java",
+            "pct": 57.1
+          },
+          {
+            "name": "TypeScript",
+            "pct": 26.1
+          },
+          {
+            "name": "HTML",
+            "pct": 12.8
+          },
+          {
+            "name": "JavaScript",
+            "pct": 2.8
+          },
+          {
+            "name": "CSS",
+            "pct": 0.9
+          }
+        ],
+        "topics": [],
+        "url": "https://github.com/MhamedSalama123/teamflow",
+        "homepage": "",
+        "stars": 0,
+        "updated": "2026-07-05T18:58:14Z"
+      },
+      "video": {},
+      "poster": {}
+    },
+    {
+      "name": "KarriereScout",
+      "url": "https://github.com/MhamedSalama123/KarriereScout",
+      "homepage": "",
+      "desc": "Local job-hunting tool for the German market — scrapes StepStone/Indeed/LinkedIn, filters by keywords, scores postings against your CV (ATS-style), and tracks applications in a Flask web UI.",
+      "lang": "Python",
+      "topics": [],
+      "stars": 0,
+      "pushed": "2026-06-27T22:14:10Z",
+      "created": "2026-06-27T21:32:40Z",
+      "trailer": {
+        "name": "KarriereScout",
+        "title": {
+          "en": "KarriereScout",
+          "de": "KarriereScout"
+        },
+        "tagline": {
+          "en": "A self-hosted job-hunting dashboard for the German market",
+          "de": "Ein selbst gehostetes Dashboard für die Jobsuche in Deutschland"
+        },
+        "summary": {
+          "en": "A self-hosted job-hunting dashboard for the German market. It scrapes StepStone, Indeed and LinkedIn, filters postings by keyword, scores each one against your CV ATS-style, and tracks the application pipeline in a local web UI.",
+          "de": "Ein selbst gehostetes Dashboard für die Jobsuche in Deutschland. Es durchsucht StepStone, Indeed und LinkedIn, filtert Stellen nach Stichwörtern, bewertet jede Anzeige ATS-artig gegen den Lebenslauf und verfolgt den Bewerbungsstand in einer lokalen…"
+        },
+        "features": {
+          "en": [
+            {
+              "title": "Multi-source scraping with Playwright, requests and…",
+              "detail": ""
+            },
+            {
+              "title": "Résumé-fit scoring from PDF or DOCX, with category…",
+              "detail": ""
+            },
+            {
+              "title": "Pipeline",
+              "detail": "New → Applying → Applied → Ignored"
+            },
+            {
+              "title": "Scheduled scans and phone push notifications via ntfy.sh",
+              "detail": ""
+            }
+          ],
+          "de": [
+            {
+              "title": "Scraping mehrerer Quellen mit Playwright, requests und…",
+              "detail": ""
+            },
+            {
+              "title": "Lebenslauf-Matching aus PDF oder DOCX, mit Kategorien und…",
+              "detail": ""
+            },
+            {
+              "title": "Pipeline",
+              "detail": "Neu → In Bearbeitung → Beworben → Ignoriert"
+            },
+            {
+              "title": "Geplante Suchläufe und Push-Benachrichtigungen aufs Handy…",
+              "detail": ""
+            }
+          ]
+        },
+        "stack": [
+          "Python",
+          "Playwright",
+          "SQLite",
+          "Flask",
+          "BeautifulSoup",
+          "HTML"
+        ],
+        "languages": [
+          {
+            "name": "Python",
+            "pct": 61.7
+          },
+          {
+            "name": "HTML",
+            "pct": 38.2
+          },
+          {
+            "name": "Batchfile",
+            "pct": 0
+          }
+        ],
+        "topics": [],
+        "url": "https://github.com/MhamedSalama123/KarriereScout",
+        "homepage": "",
+        "stars": 0,
+        "updated": "2026-06-27T22:14:10Z"
+      },
+      "video": {
+        "en": "videos/KarriereScout-en.mp4",
+        "de": "videos/KarriereScout-de.mp4"
+      },
+      "poster": {
+        "en": "videos/KarriereScout-en.jpg",
+        "de": "videos/KarriereScout-de.jpg"
+      }
+    }
+  ]
+}

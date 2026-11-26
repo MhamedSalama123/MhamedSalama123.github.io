@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project trailer</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+  html,body{margin:0;background:#0b0f19;color:#eef1f8;font-family:system-ui,sans-serif}
+  #stage{width:min(100vw,177.78vh);margin:0 auto}
+  body.record #stage{width:1280px}
+  #msg{padding:24px}
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<p id="msg" hidden></p>
+<script src="projects.js"></script>
+<script src="lib/trailer-data.js"></script>
+<script src="lib/trailer.js"></script>
+<script>
+(function () {
+  // ?repo=NAME&lang=en|de   [&t=12.5 freeze at a time]   [&record=1 used by scripts/build.mjs]
+  var q = new URLSearchParams(location.search), CFG = window.PORTFOLIO || {};
+  var name = q.get("repo"), lang = q.get("lang") === "de" ? "de" : "en", record = q.has("record");
+  if (record) document.body.classList.add("record");
+  function fail(m) { var p = document.getElementById("msg"); p.hidden = false; p.textContent = m; window.__trailerError = m; }
+  if (!name) return fail("Add ?repo=<repository name> to the URL.");
+
+  fetch("data/repos.json", { cache: "no-store" }).then(function (r) { if (!r.ok) throw 0; return r.json(); })
+    .then(function (db) {
+      var repo = (db.repos || []).filter(function (x) { return x.name === name; })[0];
+      if (!repo) throw 0;
+      return repo.trailer;
+    })
+    .catch(function () {   // not built yet: use the live GitHub API (description only)
+      return fetch("https://api.github.com/repos/" + CFG.githubUser + "/" + name).then(function (r) { return r.json(); }).then(function (r) {
+        return TrailerData.build({ name: r.name, url: r.html_url, homepage: r.homepage, desc: r.description, lang: r.language,
+          topics: r.topics, stars: r.stargazers_count, pushed: r.pushed_at }, null, null, (CFG.details || {})[name]);
+      });
+    })
+    .then(function (data) {
+      return (document.fonts ? document.fonts.ready : Promise.resolve()).then(function () {
+        var p = Trailer.create(document.getElementById("stage"), data, lang, { user: CFG.githubUser, noClick: record, loop: !record });
+        window.__trailer = p;
+        if (q.has("t")) p.seek(+q.get("t"));
+        else if (!record) p.play();
+        window.__trailerReady = true;
+      });
+    })
+    .catch(function (e) { fail("Could not load trailer for " + name + ": " + e); });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+node_modules/
+*.tmp.mp4
+chrome-profile/
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
