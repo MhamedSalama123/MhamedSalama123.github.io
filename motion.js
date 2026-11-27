@@ -33,10 +33,39 @@
     Object.keys(links).forEach(function (id) { var s = document.getElementById(id); if (s) spy.observe(s); });
   }
 
+  /* ---------- hero background network (shown in light mode): glowing nodes linked to their nearest neighbours ---------- */
+  (function drawNet() {
+    var bgEl = document.querySelector(".hero-bg");
+    if (!bgEl) return;
+    var W = 1200, H = 760, seed = 7;
+    function rnd() { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; }   // deterministic
+    var pts = [];
+    for (var k = 0; k < 34; k++) pts.push({ x: 30 + rnd() * (W - 60), y: 30 + rnd() * (H - 60), r: 2 + rnd() * 3.5 });
+    var lines = "", seen = {};
+    pts.forEach(function (p, i) {
+      pts.map(function (q, j) { return { j: j, d: Math.hypot(p.x - q.x, p.y - q.y) }; })
+        .filter(function (o) { return o.j !== i; }).sort(function (a, b) { return a.d - b.d; }).slice(0, 3)
+        .forEach(function (o) {
+          var key = Math.min(i, o.j) + "-" + Math.max(i, o.j);
+          if (seen[key] || o.d > 260) return; seen[key] = 1;
+          var q = pts[o.j];
+          lines += '<line x1="' + p.x.toFixed(1) + '" y1="' + p.y.toFixed(1) + '" x2="' + q.x.toFixed(1) + '" y2="' + q.y.toFixed(1) + '"/>';
+        });
+    });
+    var dots = pts.map(function (p, i) {
+      return '<circle class="' + (i % 4 === 0 ? "pulse" : "") + '" style="animation-delay:' + (i % 7) * 0.45 + 's" cx="' + p.x.toFixed(1) + '" cy="' + p.y.toFixed(1) + '" r="' + p.r.toFixed(1) + '"/>';
+    }).join("");
+    var svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    svg.setAttribute("class", "hero-net"); svg.setAttribute("viewBox", "0 0 " + W + " " + H);
+    svg.setAttribute("preserveAspectRatio", "xMidYMid slice");
+    svg.innerHTML = '<g class="net-l">' + lines + '</g><g class="net-d">' + dots + "</g>";
+    bgEl.appendChild(svg);
+  })();
+
   if (reduce || !("IntersectionObserver" in window)) return;
 
   /* ---------- reveal on scroll (staggered inside groups) ---------- */
-  var SEL = ".sec-head, .carousel, .repo, .scat, .role, .timeline > li, .stats, .about > div, h3.sub";
+  var SEL = ".sec-head, .carousel, .repo, .scat, .role, .timeline > li, .stats, .about > div, h3.sub, .help .caps li";
   var io = new IntersectionObserver(function (entries) {
     entries.forEach(function (e) {
       if (!e.isIntersecting) return;
@@ -91,12 +120,12 @@
   }, { passive: true });
 
   /* ---------- gentle 3D tilt of the photo ---------- */
-  var hero = document.querySelector(".hero"), photo = document.querySelector(".hero .avatar");
+  var hero = document.querySelector(".hero"), photo = document.querySelector(".hero-photo img");
   if (hero && photo && matchMedia("(hover: hover)").matches) {
     hero.addEventListener("pointermove", function (e) {
       var r = photo.getBoundingClientRect();
       var x = (e.clientX - (r.left + r.width / 2)) / innerWidth, y = (e.clientY - (r.top + r.height / 2)) / innerHeight;
-      photo.style.transform = "perspective(900px) rotateY(" + (x * 14).toFixed(2) + "deg) rotateX(" + (-y * 14).toFixed(2) + "deg)";
+      photo.style.transform = "perspective(1200px) rotateY(" + (x * 6).toFixed(2) + "deg) translate(" + (x * 10).toFixed(1) + "px," + (y * 6).toFixed(1) + "px)";
     });
     hero.addEventListener("pointerleave", function () { photo.style.transform = ""; });
   }

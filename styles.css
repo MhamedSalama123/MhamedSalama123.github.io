@@ -588,7 +588,90 @@ footer{justify-content:center;text-align:center;flex-direction:column;align-item
 
 @media (max-width:720px){
   .hero{padding-block:44px 40px}
-  .hero .avatar{width:128px}
   .caps{grid-template-columns:1fr}
   section{padding-block:72px}
+}
+
+/* =====================================================================
+   Hero: the first section fills the screen. Text left, large cut-out photo right.
+   Light mode: lavender wash + glowing node network.   Dark mode: neon bokeh + bold uppercase headline.
+   ===================================================================== */
+:root{--hero-top:#ECE8FB;--net-op:1;--bokeh-op:0;--blob2:#8B5CF6;--blob-op:.14;
+  --glow-a:rgba(67,56,202,.26);--glow-b:rgba(139,92,246,.2);--photo-shadow:drop-shadow(0 30px 40px rgba(30,27,46,.22))}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--hero-top:#13121C;--net-op:0;--bokeh-op:1;--blob2:#2BC8FF;--blob-op:.2;
+  --glow-a:rgba(255,126,95,.34);--glow-b:rgba(43,200,255,.2);--photo-shadow:drop-shadow(0 0 46px rgba(255,126,95,.22))}}
+:root[data-theme="dark"]{--hero-top:#13121C;--net-op:0;--bokeh-op:1;--blob2:#2BC8FF;--blob-op:.2;
+  --glow-a:rgba(255,126,95,.34);--glow-b:rgba(43,200,255,.2);--photo-shadow:drop-shadow(0 0 46px rgba(255,126,95,.22))}
+
+.hero{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);justify-items:stretch;align-items:center;text-align:left;
+  gap:20px;min-height:calc(100svh - 50px);padding-block:36px 0}
+.hero>div:not(.hero-bg){max-width:none;align-items:flex-start;padding-bottom:48px}
+.hero h1{font-size:clamp(2.6rem,5.2vw,4.6rem)}
+.hero .lede{margin:22px 0 32px;max-width:560px}
+.cta{justify-content:flex-start}
+/* "I can also help with" tiles: a row right below the hero */
+.help{position:relative;z-index:1;padding:8px 0 56px;text-align:center}
+.help .caps-title{text-align:center;margin-bottom:16px}
+.help .caps{grid-template-columns:repeat(4,1fr);max-width:none;margin:0}
+@media (max-width:980px){.help .caps{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.help .caps{grid-template-columns:1fr}}
+
+/* the photo: tall, standing on the bottom edge of the section, fading softly into the page */
+.hero-photo{position:relative;margin:0;align-self:end;justify-self:center;width:100%;max-width:540px;height:min(86svh,800px);
+  display:flex;align-items:flex-end;justify-content:center}
+.hero-photo img{position:relative;z-index:1;height:100%;width:auto;max-width:none;object-fit:contain;object-position:bottom;
+  filter:var(--photo-shadow);-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent);
+  transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.hero-glow{position:absolute;left:50%;bottom:14%;width:92%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;
+  background:radial-gradient(circle,var(--glow-a),transparent 64%)}
+.hero-glow::before{content:"";position:absolute;inset:9%;border-radius:50%;border:1.5px solid color-mix(in srgb,var(--accent) 32%,transparent);
+  box-shadow:inset 0 0 50px color-mix(in srgb,var(--accent) 18%,transparent),0 0 30px color-mix(in srgb,var(--accent) 14%,transparent)}
+.hero-glow::after{content:"";position:absolute;inset:-8%;border-radius:50%;background:radial-gradient(circle at 72% 28%,var(--glow-b),transparent 55%)}
+
+/* background layers */
+.hero-bg{background:linear-gradient(180deg,var(--hero-top),var(--bg) 92%)}
+.hero-bg i{opacity:var(--blob-op)!important}
+.hero-bg i:nth-child(2){background:var(--blob2)}
+.hero-net{position:absolute;inset:0;width:100%;height:100%;opacity:var(--net-op);transition:opacity .4s;
+  -webkit-mask-image:linear-gradient(90deg,transparent 18%,#000 58%);mask-image:linear-gradient(90deg,transparent 18%,#000 58%)}
+.hero-net line{stroke:var(--accent);stroke-width:1;opacity:.2}
+.hero-net circle{fill:var(--accent);opacity:.5;filter:drop-shadow(0 0 5px var(--accent))}
+.bokeh{position:absolute;inset:0;opacity:var(--bokeh-op);transition:opacity .4s;filter:blur(1.5px);background:
+  radial-gradient(circle at 6% 18%,rgba(255,126,95,.55),transparent 22px),
+  radial-gradient(circle at 14% 64%,rgba(43,200,255,.45),transparent 30px),
+  radial-gradient(circle at 24% 30%,rgba(255,184,107,.35),transparent 14px),
+  radial-gradient(circle at 34% 82%,rgba(255,126,95,.4),transparent 26px),
+  radial-gradient(circle at 46% 12%,rgba(43,200,255,.35),transparent 18px),
+  radial-gradient(circle at 58% 70%,rgba(255,184,107,.4),transparent 34px),
+  radial-gradient(circle at 66% 22%,rgba(255,126,95,.5),transparent 20px),
+  radial-gradient(circle at 78% 52%,rgba(43,200,255,.4),transparent 40px),
+  radial-gradient(circle at 88% 16%,rgba(255,184,107,.45),transparent 24px),
+  radial-gradient(circle at 94% 78%,rgba(255,126,95,.45),transparent 30px),
+  radial-gradient(circle at 72% 90%,rgba(43,200,255,.3),transparent 46px),
+  radial-gradient(circle at 40% 48%,rgba(255,126,95,.18),transparent 90px)}
+
+/* dark mode: bold uppercase headline and an outlined status pill, like a poster */
+:root[data-theme="dark"] .hero h1{text-transform:uppercase;font-weight:900;letter-spacing:-.02em;line-height:.96;font-size:clamp(2.3rem,4.4vw,4rem)}
+:root[data-theme="dark"] .status{background:transparent;border:1.5px solid var(--accent);text-transform:uppercase;letter-spacing:.05em;font-weight:700;font-size:.68rem;color:var(--fg)}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) .hero h1{text-transform:uppercase;font-weight:900;letter-spacing:-.02em;line-height:.96;font-size:clamp(2.3rem,4.4vw,4rem)}
+  :root:not([data-theme="light"]) .status{background:transparent;border:1.5px solid var(--accent);text-transform:uppercase;letter-spacing:.05em;font-weight:700;font-size:.68rem;color:var(--fg)}
+}
+:root[data-theme="dark"] .hero h1{font-size:clamp(2.1rem,3.6vw,3.4rem)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hero h1{font-size:clamp(2.1rem,3.6vw,3.4rem)}}
+
+@media (prefers-reduced-motion:no-preference){
+  .hero-net circle.pulse{transform-box:fill-box;transform-origin:center;animation:netPulse 3.4s ease-in-out infinite}
+  @keyframes netPulse{50%{opacity:1;transform:scale(1.9)}}
+  .bokeh{animation:bokehDrift 26s ease-in-out infinite alternate}
+  @keyframes bokehDrift{to{transform:translate(-18px,12px) scale(1.04)}}
+  .hero-glow::before{animation:ringBreath 6s ease-in-out infinite}
+  @keyframes ringBreath{50%{transform:scale(1.04);opacity:.7}}
+}
+
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;min-height:0;padding-block:24px 48px;gap:0}
+  .hero-photo{order:-1;height:min(58svh,520px);max-width:420px}
+  .hero>div:not(.hero-bg){padding-bottom:0}
+  .caps{grid-template-columns:1fr}
 }

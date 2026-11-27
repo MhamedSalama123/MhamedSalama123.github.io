@@ -48,22 +48,12 @@
 
   <!-- HERO -->
   <div class="hero">
-    <div class="hero-bg" aria-hidden="true"><i></i><i></i><i></i></div>
+    <!-- background: glowing node network (light mode) / neon bokeh lights (dark mode); the network is drawn by motion.js -->
+    <div class="hero-bg" aria-hidden="true"><i></i><i></i><i></i><span class="bokeh"></span></div>
     <div>
       <div class="status"><i></i><span data-de="Offen für Werkstudenten- &amp; Einstiegspositionen · 16–20 Std./Woche">Open to Werkstudent &amp; entry-level roles · 16–20 h/week</span></div>
-      <h1 data-de="Full-Stack-Entwickler.<br><span>Student der Softwaretechnik.</span>">Full stack developer.<br><span>Software Engineering student.</span></h1>
+      <h1 data-de="Full-Stack-Entwickler.<br><span>Student der Software&amp;shy;technik.</span>">Full stack developer.<br><span>Software Engineering student.</span></h1>
       <p class="lede" data-de="Ich entwickle &lt;span class=kw&gt;Webanwendungen von Anfang bis Ende&lt;/span&gt;: Backends mit Spring Boot und Python, REST-APIs, Frontends mit Angular und JavaScript, mit PostgreSQL oder SQLite als Datenbank. Ich studiere Software Engineering an der Universität Duisburg-Essen.">I build <span class="kw">web applications end to end</span>: Spring Boot and Python backends, REST APIs, Angular and JavaScript frontends, with PostgreSQL or SQLite underneath. Currently studying Software Engineering at the University of Duisburg-Essen.</p>
-      <p class="caps-title" data-de="Außerdem unterstütze ich bei:">I can also help with:</p>
-      <ul class="caps">
-        <li data-de="<b>Datenanalyse &amp; Reports</b>: Daten mit Python, SQL und Excel sammeln, bereinigen und auswerten und als klare Berichte aufbereiten">
-          <b>Data analysis &amp; reports</b>: collecting, cleaning and analysing data with Python, SQL and Excel, and turning it into clear reports</li>
-        <li data-de="<b>Chatbots &amp; KI-Funktionen</b>: KI-Assistenten und LLM-basiertes Auslesen von E-Mails und Dokumenten (TeamFlow, SEP)">
-          <b>Chatbots &amp; AI features</b>: AI assistants and LLM-based parsing of emails and documents (TeamFlow, SEP)</li>
-        <li data-de="<b>Automatisierung</b>: Web-Scraping, geplante Abläufe und Push-Benachrichtigungen (KarriereScout)">
-          <b>Automation</b>: web scraping, scheduled jobs and push notifications (KarriereScout)</li>
-        <li data-de="<b>KI-Qualität &amp; Testing</b>: KI-Ausgaben nach klaren Kriterien bewerten, automatisierte Tests mit JUnit und Jasmine">
-          <b>AI quality &amp; testing</b>: evaluating AI output against clear criteria, automated tests with JUnit and Jasmine</li>
-      </ul>
       <div class="cta">
         <a class="btn primary" href="#projects" data-de="Projekte ansehen">See projects</a>
         <a class="btn" id="cvBtn" href="assets/CV_Mohamed_Salama_EN.pdf" data-href-de="assets/Lebenslauf_Mohamed_Salama_DE.pdf" download hidden data-de="Lebenslauf (PDF) ↓">Download CV (PDF) ↓</a>
@@ -71,7 +61,25 @@
         <a class="btn" href="https://www.linkedin.com/in/mohamed-salama-a4b074351/" target="_blank" rel="noopener">LinkedIn ↗</a>
       </div>
     </div>
-    <img class="avatar" src="assets/photo.jpg" alt="Mohamed Salama" width="600" height="750">
+    <figure class="hero-photo">
+      <span class="hero-glow" aria-hidden="true"></span>
+      <img src="assets/hero.png" alt="Mohamed Salama" width="760" height="950" fetchpriority="high">
+    </figure>
+  </div>
+
+  <!-- WHAT ELSE I CAN HELP WITH (right below the hero) -->
+  <div class="help">
+    <p class="caps-title" data-de="Außerdem unterstütze ich bei:">I can also help with:</p>
+    <ul class="caps">
+      <li data-de="<b>Datenanalyse &amp; Reports</b>: Daten mit Python, SQL und Excel sammeln, bereinigen und auswerten und als klare Berichte aufbereiten">
+        <b>Data analysis &amp; reports</b>: collecting, cleaning and analysing data with Python, SQL and Excel, and turning it into clear reports</li>
+      <li data-de="<b>Chatbots &amp; KI-Funktionen</b>: KI-Assistenten und LLM-basiertes Auslesen von E-Mails und Dokumenten (TeamFlow, SEP)">
+        <b>Chatbots &amp; AI features</b>: AI assistants and LLM-based parsing of emails and documents (TeamFlow, SEP)</li>
+      <li data-de="<b>Automatisierung</b>: Web-Scraping, geplante Abläufe und Push-Benachrichtigungen (KarriereScout)">
+        <b>Automation</b>: web scraping, scheduled jobs and push notifications (KarriereScout)</li>
+      <li data-de="<b>KI-Qualität &amp; Testing</b>: KI-Ausgaben nach klaren Kriterien bewerten, automatisierte Tests mit JUnit und Jasmine">
+        <b>AI quality &amp; testing</b>: evaluating AI output against clear criteria, automated tests with JUnit and Jasmine</li>
+    </ul>
   </div>
 
   <!-- QUICK FACTS -->
