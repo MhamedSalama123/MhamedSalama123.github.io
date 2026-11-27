@@ -87,7 +87,7 @@
   }).join("");
 
   var calm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var PALETTE = ["#8b8dff", "#2bc8ff", "#4ade80", "#ffbe5c", "#ff7eb3", "#c084fc", "#38bdf8", "#f472b6", "#a3e635", "#fb923c"];
+  var PALETTE = ["var(--accent-2)", "var(--accent)"];   // calm: categories alternate teal / marigold
   var itemOf = {}, catIdx = {};
   CATEGORIES.forEach(function (c, ci) { c.items.forEach(function (it) { itemOf[en(it)] = it; catIdx[en(it)] = ci; }); });
   function L() { return document.documentElement.lang === "de" ? "de" : "en"; }
@@ -149,7 +149,7 @@
     box.innerHTML =
       '<svg class="net-lines" width="' + W + '" height="' + H + '" viewBox="0 0 ' + W + " " + H + '" aria-hidden="true">' +
       '<defs><linearGradient id="netGrad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="' + W + '" y2="' + H + '">' +
-      '<stop offset="0" stop-color="#8b8dff"/><stop offset=".5" stop-color="#2bc8ff"/><stop offset="1" stop-color="#ff7eb3"/></linearGradient></defs>' +
+      '<stop offset="0" style="stop-color:var(--accent)"/><stop offset="1" style="stop-color:var(--accent-2)"/></linearGradient></defs>' +
       '<ellipse class="halo" cx="' + cx + '" cy="' + cy + '" rx="' + rx * 0.87 + '" ry="' + ry * 0.87 + '"/>' + ring + spokes + "</svg>" +
       role.skills.map(function (s) {
         var col = PALETTE[catIdx[s] % PALETTE.length], cat = CATEGORIES[catIdx[s]];
