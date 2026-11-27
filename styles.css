@@ -92,59 +92,6 @@ ul.feat li::marker{color:var(--accent)}
 .badge{font:600 .7rem var(--mono);color:var(--bg);background:var(--accent);border-radius:4px;padding:2px 6px;margin-left:8px;vertical-align:middle}
 @media (max-width:800px){.proj{grid-template-columns:1fr}.proj-side{border-left:0;border-top:1px solid var(--line)}}
 
-/* ================= game mode (game.js) ================= */
-.game-rail,.game-toasts{display:none}
-.game-on .game-rail{display:block}
-.game-on .game-toasts{display:grid}
-.game-btn{opacity:.55;transition:opacity .2s}
-.game-on .game-btn,.game-btn:hover{opacity:1}
-
-/* level map on the right edge */
-.game-rail{position:fixed;right:max(18px,env(safe-area-inset-right,0px));top:110px;bottom:70px;width:30px;z-index:4;pointer-events:none}
-.rail-line{position:absolute;left:50%;top:0;bottom:0;width:3px;margin-left:-1.5px;border-radius:3px;background:color-mix(in srgb,var(--fg) 10%,transparent)}
-.rail-fill{position:absolute;left:0;top:0;width:100%;border-radius:3px;background:linear-gradient(#8b8dff,#2bc8ff,#ff7eb3,#ffbe5c);
-  box-shadow:0 0 10px color-mix(in srgb,#2bc8ff 60%,transparent)}
-.cp{position:absolute;left:50%;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;display:grid;place-items:center;
-  background:var(--surface);border:2px solid color-mix(in srgb,var(--fg) 22%,transparent);transition:border-color .3s,background .3s,transform .3s}
-.cp em{position:absolute;right:24px;font:600 .62rem var(--mono);color:var(--muted);font-style:normal;opacity:0;transition:opacity .3s}
-.cp.done{border-color:#ffbe5c;background:color-mix(in srgb,#ffbe5c 30%,var(--surface))}
-.cp.here{transform:scale(1.25)}
-.cp.here em{opacity:1}
-.cp.hit::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid #ffbe5c;animation:cpBurst .8s ease-out forwards}
-@keyframes cpBurst{to{transform:scale(2.6);opacity:0}}
-.rocket{position:absolute;left:50%;top:0;width:28px;height:28px;z-index:2;transform:translate(-50%,-50%)}
-.rocket svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 0 6px color-mix(in srgb,#2bc8ff 55%,transparent))}
-.rocket .hull{fill:var(--surface);stroke:var(--accent);stroke-width:1.6}
-.rocket .win{fill:#2bc8ff}
-.rocket .fin{fill:none;stroke:#ff7eb3;stroke-width:1.8;stroke-linejoin:round}
-.rocket .flame{fill:#ffbe5c;transform-origin:16px 24px;transform:scaleY(.45);opacity:.6;transition:transform .2s,opacity .2s}
-.rocket.boost .flame{transform:scaleY(1.2);opacity:1;animation:flame .12s linear infinite alternate}
-@keyframes flame{to{transform:scaleY(.85) scaleX(.85);fill:#ff7eb3}}
-.trail{position:fixed;z-index:3;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;pointer-events:none;
-  background:radial-gradient(#fff,#ffbe5c 40%,transparent 70%);animation:trail .65s ease-out forwards}
-@keyframes trail{to{transform:scale(.2);opacity:0}}
-@media (max-width:1180px){.game-on .game-rail{display:none}}
-
-/* level-up toasts */
-.game-toasts{position:fixed;left:max(16px,env(safe-area-inset-left,0px));bottom:20px;z-index:20;gap:10px;pointer-events:none}
-.game-toast{display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:14px;min-width:250px;
-  background:var(--surface);border:1px solid color-mix(in srgb,#ffbe5c 55%,var(--line));
-  box-shadow:0 18px 40px -16px rgba(0,0,0,.5),0 0 0 4px color-mix(in srgb,#ffbe5c 12%,transparent);
-  animation:toastIn .55s cubic-bezier(.3,1.5,.5,1) both}
-.game-toast.out{animation:toastOut .45s ease forwards}
-.game-toast small{display:block;font:700 .64rem var(--mono);letter-spacing:.1em;color:#e0a230}
-.game-toast b{font:700 1rem var(--display)}
-.game-toast em{margin-left:auto;font:700 .8rem var(--mono);font-style:normal;color:var(--ok)}
-.gt-ico{font-size:1.5rem;animation:icoSpin .7s cubic-bezier(.3,1.6,.5,1) both .1s}
-.game-toast.boss{border-color:#ff7eb3;box-shadow:0 18px 40px -16px rgba(0,0,0,.5),0 0 0 4px color-mix(in srgb,#ff7eb3 18%,transparent)}
-@keyframes toastIn{from{transform:translateX(-120%) scale(.9);opacity:0}}
-@keyframes toastOut{to{transform:translateX(-120%);opacity:0}}
-@keyframes icoSpin{from{transform:scale(0) rotate(-180deg)}}
-.confetti{position:fixed;inset:0;z-index:30;pointer-events:none;overflow:hidden}
-.confetti i{position:absolute;top:-12px;width:9px;height:14px;border-radius:2px;animation:confetti 2.2s cubic-bezier(.2,.6,.35,1) forwards}
-@keyframes confetti{to{transform:translate(var(--x),var(--y)) rotate(var(--r));opacity:0}}
-@media (prefers-reduced-motion:reduce){.game-toast,.gt-ico{animation:none}.confetti{display:none}}
-
 /* ================= 3D project carousel ================= */
 .carousel{position:relative;outline:none}
 .carousel:focus-visible{outline:2px solid var(--accent);outline-offset:8px;border-radius:14px}
