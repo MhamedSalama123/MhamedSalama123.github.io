@@ -1,7 +1,81 @@
 {
-  "generated": "2026-11-27T19:17:56.336Z",
+  "generated": "2026-11-28T01:32:07.443Z",
   "user": "MhamedSalama123",
   "repos": [
+    {
+      "name": "workflow",
+      "url": "https://github.com/MhamedSalama123/workflow",
+      "homepage": null,
+      "desc": "A maintenance platform (CMMS) where employees report problems, managers assign them, and technicians fix them. It includes preventive maintenance, QR codes, reports and AI-assisted triage.",
+      "lang": "TypeScript",
+      "topics": [],
+      "stars": 0,
+      "pushed": "2026-11-27T20:33:05Z",
+      "created": "2026-11-27T19:40:20Z",
+      "trailer": {
+        "name": "workflow",
+        "title": "Workflow",
+        "tagline": "A maintenance platform (CMMS) where employees report problems, managers assign them, and technicians fix them",
+        "summary": "A maintenance platform (CMMS) where employees report problems, managers assign them, and technicians fix them. It includes preventive maintenance, QR codes, reports and AI-assisted triage.",
+        "features": [
+          {
+            "title": "User stories",
+            "detail": ""
+          },
+          {
+            "title": "Permission matrix",
+            "detail": ""
+          },
+          {
+            "title": "Ticket lifecycle",
+            "detail": ""
+          },
+          {
+            "title": "Data model",
+            "detail": ""
+          }
+        ],
+        "stack": [
+          "Spring Boot",
+          "JPA",
+          "React",
+          "TypeScript",
+          "PostgreSQL",
+          "Docker Compose"
+        ],
+        "languages": [
+          {
+            "name": "TypeScript",
+            "pct": 41.1
+          },
+          {
+            "name": "CSS",
+            "pct": 36.1
+          },
+          {
+            "name": "Java",
+            "pct": 20.9
+          },
+          {
+            "name": "HTML",
+            "pct": 2
+          }
+        ],
+        "topics": [],
+        "url": "https://github.com/MhamedSalama123/workflow",
+        "homepage": "",
+        "stars": 0,
+        "updated": "2026-11-27T20:33:05Z"
+      },
+      "video": {
+        "en": "videos/workflow-en.mp4",
+        "de": "videos/workflow-de.mp4"
+      },
+      "poster": {
+        "en": "videos/workflow-en.jpg",
+        "de": "videos/workflow-de.jpg"
+      }
+    },
     {
       "name": "Reise--und-Kalenderverwaltungsplattform",
       "url": "https://github.com/MhamedSalama123/Reise--und-Kalenderverwaltungsplattform",
